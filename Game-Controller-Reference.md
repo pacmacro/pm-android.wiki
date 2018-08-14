@@ -1,0 +1,1 @@
+The `GameController` handles the main game loop.
