@@ -4,4 +4,6 @@
   - [[Activity and Fragment Reference|Activity-and-Fragment-Reference]]
   - [[API Client Reference|api-client-reference]]
   - [[Game Controller Reference|game-controller-reference]]
+  - [[Character Manager Reference|character-manager-reference]]
+  - [[Pellet Manager Reference|pellet-manager-reference]]
 - [[Other functionality|other-functionality]]
