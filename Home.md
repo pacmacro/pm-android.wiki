@@ -1,6 +1,1 @@
-## Table of Contents
-1. [[Overview|Overview]]
-1. Activity/Fragment Structure
-1. API Client
-1. Game Controller
-1. Configuration
+Start with the [[Overview|overview]] to get an idea of how everything works, then dive in to individual sections for a more in-depth look. [[Configuration|configuration]] holds information about changing game parameters like update intervals.
