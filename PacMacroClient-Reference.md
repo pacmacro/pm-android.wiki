@@ -1,4 +1,4 @@
-This class is a [`Retrofit`](https://square.github.io/retrofit/) API client. It uses [`Retrofit`](https://square.github.io/retrofit/) for sending/receiving HTTP requests and [`GSON`](https://github.com/google/gson) for serialization/deserialization of requests/responses.
+This class is the API client. It uses [`Retrofit`](https://square.github.io/retrofit/) for sending/receiving HTTP requests and [`GSON`](https://github.com/google/gson) for serialization/deserialization of requests/responses. The actual HTTP calls used are defined in [[PacMacroService|pacmacroservice-reference]].
 
 ## Fields
 #### `private static final String TAG`
