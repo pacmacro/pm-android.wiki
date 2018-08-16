@@ -1,1 +1,0 @@
-The API client lives in the `PacMacroClient` class.
