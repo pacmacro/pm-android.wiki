@@ -5,9 +5,9 @@
   - API
     - [[PacMacroClient|pacmacroclient-reference]]
   - Controller
-    - [[Game Controller|game-controller-reference]]
-    - [[Character Manager|character-manager-reference]]
-    - [[Pellet Manager|pellet-manager-reference]]
+    - [[GameController|game-controller-reference]]
+    - [[CharacterManager|character-manager-reference]]
+    - [[PelletManager|pellet-manager-reference]]
   - Model
     - [[Character|character]]
     - [[Pellet|pellet]]
