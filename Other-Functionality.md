@@ -1,0 +1,2 @@
+## Sudo mode
+There is a special boolean preference under the key "sudo" that defines whether a user is in "Sudo mode" or not. A user can enter Sudo mode by tapping on the PacMacro icon in the `CreditsActivity` 10 times. Currently, this doesn't do anything, but it was added with the intention of one day opening up options for modifying the game state (ie. pausing the game), or other administrative actions.
