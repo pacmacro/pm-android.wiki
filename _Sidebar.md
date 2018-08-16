@@ -1,13 +1,13 @@
 - [[Overview|overview]]
 - [[Configuration|configuration]]
 - Reference
-  - [[Activity and Fragment Reference|Activity-and-Fragment-Reference]]
+  - [[Activity and Fragment|Activity-and-Fragment-Reference]]
   - API
-    - [[PacMacroClient Reference|pacmacroclient-reference]]
+    - [[PacMacroClient|pacmacroclient-reference]]
   - Controller
-    - [[Game Controller Reference|game-controller-reference]]
-    - [[Character Manager Reference|character-manager-reference]]
-    - [[Pellet Manager Reference|pellet-manager-reference]]
+    - [[Game Controller|game-controller-reference]]
+    - [[Character Manager|character-manager-reference]]
+    - [[Pellet Manager|pellet-manager-reference]]
   - Model
     - [[Character|character]]
     - [[Pellet|pellet]]
