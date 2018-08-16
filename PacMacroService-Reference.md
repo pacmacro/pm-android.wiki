@@ -1,0 +1,1 @@
+This interface defines the HTTP requests and responses for each API call. [See the file for details](https://github.com/pacmacro/pm-android/blob/master/app/src/main/java/ca/sfu/pacmacro/API/PacMacroService.java).
