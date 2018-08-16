@@ -22,7 +22,7 @@ The game loop. An action is registered to refresh pellet data via an API call.
 Constructor. Each parameter is assigned to a field (see above), and a game loop action is registered to update pellets.
 
 #### `void onPelletsReceived(PelletReceivedEvent event)`
-An `EventBus` handler. For each pellet received, the location, type, and visibility is extracted, the pellet is plotted on a map (via `mMapCallback`), it's visibility is set, and it is added to `mPelletList`.
+An `EventBus` handler for when new pellet data is received. For each pellet received, the location, type, and visibility is extracted, the pellet is plotted on a map (via `mMapCallback`), it's visibility is set, and it is added to `mPelletList`.
 
 #### `void clearPellets()`
 Convenience method for clearing the circle (on the map) for each pellet in `mPelletList`. This method makes all the pellets disappear on the map.
