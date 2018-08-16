@@ -5,7 +5,7 @@ This class registers a game loop action to refresh characters from the server, a
 Used for logging.
 
 #### `private PacMacroClient mApiClient`
-The API client, passed in through the constructor.
+The API client for making requests.
 
 #### `private List<Character> mCharacterList`
 The list of characters.
@@ -16,9 +16,12 @@ The callback used to create new character markers on a map (when a character is 
 #### `private CharacterDisplayCriteria mDisplayCriteria`
 The criteria for defining visibility of a character (based on the team of the current user).
 
+#### `private GameController mGameController`
+The game loop.
+
 ## Methods
 #### `CharacterManager(PacMacroClient apiClient, InitializeMarkerCallback callback, GameController gameController, CharacterDisplayCriteria displayCriteria)`
-Constructor. The `apiClient` provides access to making API calls, `callback` is a callback passed in by the calling code allowing the caller to initialize a marker (for example, letting the `SpectatorActivity` initialize character markers on its map), `gameController` holds the game loop, and `displayCriteria` defines which characters should be displayed.
+Constructor. Parameters are assigned to their fields (which are described above), and an action is registered in the game loop to update characters.
 
 #### `CharacterManager(PacMacroClient apiClient, GameController gameController, CharacterDisplayCriteria displayCriteria)`
 Constructor. Defines an empty `InitializeMarkerCallback` and calls the previous constructor.
