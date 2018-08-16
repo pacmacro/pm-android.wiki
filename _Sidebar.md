@@ -4,6 +4,7 @@
   - [[Activity and Fragment|Activity-and-Fragment-Reference]]
   - API
     - [[PacMacroClient|pacmacroclient-reference]]
+    - [[PacMacroService|pacmacroservice-reference]]
   - Controller
     - [[GameController|game-controller-reference]]
     - [[CharacterManager|character-manager-reference]]
