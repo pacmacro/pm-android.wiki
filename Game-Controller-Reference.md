@@ -1,10 +1,10 @@
 The `GameController` handles the main game loop. Activities should instantiate it when they are created, and use the `registerAction` method to add actions to the game loop.
 
 # Fields
-## TIMER_DELAY
+## `TIMER_DELAY`
 The time, in milliseconds, before the first run of the timer.
 
-## TIMER_INTERVAL
+## `TIMER_INTERVAL`
 The time (period), in milliseconds, between each run of the timer.
 
 # Methods
